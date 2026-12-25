@@ -26,3 +26,158 @@
     </nav>
   </header>
 
+<main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">THE PEARL OF THE INDIAN OCEAN</p>
+        <h1>Find your own<br><em>piece of paradise.</em></h1>
+        <p class="hero-copy">From misty mountain trails to golden coastlines, discover the magic of Sri Lanka with journeys made for you.</p>
+        <a class="button button-primary" href="#destinations">Explore destinations <span>↗</span></a>
+      </div>
+      <div class="hero-note"><span>01 / 04</span><span class="note-line"></span><span>Discover Sri Lanka</span></div>
+    </section>
+
+    <section class="search-wrap container" aria-label="Find a destination">
+      <form class="search-panel" id="searchForm">
+        <label><span>Where to?</span><input id="destinationSearch" type="search" placeholder="Search a destination"></label>
+        <label><span>Travel style</span><select id="styleFilter"><option value="all">Any experience</option><option value="nature">Nature & adventure</option><option value="culture">Culture & heritage</option><option value="beach">Beach escape</option></select></label>
+        <button class="button button-dark" type="submit">Find a trip <span>→</span></button>
+      </form>
+    </section>
+     <section class="section container" id="destinations">
+      <div class="section-heading">
+        <div><p class="eyebrow">PLACES TO FALL IN LOVE WITH</p><h2>Explore popular <em>destinations</em></h2></div>
+        <p class="section-intro">Every corner of the island has a story. Find the place that speaks to you.</p>
+      </div>
+      <div class="filter-row" id="destinationFilters">
+        <button class="filter active" data-filter="all">All places</button>
+        <button class="filter" data-filter="nature">Nature</button>
+        <button class="filter" data-filter="culture">Culture</button>
+        <button class="filter" data-filter="beach">Beaches</button>
+      </div>
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card" data-category="nature" data-name="Ella">
+          <img src="https://images.unsplash.com/photo-1588598198321-9735fd5c9c1b?auto=format&fit=crop&w=900&q=85" alt="Lush green tea country in Ella">
+          <div class="card-overlay"><span class="tag">NATURE</span><h3>Ella</h3><p>Cloud-kissed hills & scenic trails</p><a href="#packages" class="text-link">Explore place ↗</a></div>
+        </article>
+        <article class="destination-card tall" data-category="culture" data-name="Sigiriya">
+          <img src="https://images.unsplash.com/photo-1580974852861-c381510bc98a?auto=format&fit=crop&w=900&q=85" alt="Ancient Sigiriya rock fortress">
+          <div class="card-overlay"><span class="tag">HERITAGE</span><h3>Sigiriya</h3><p>An ancient wonder in the sky</p><a href="#packages" class="text-link">Explore place ↗</a></div>
+        </article>
+        <article class="destination-card" data-category="beach" data-name="Mirissa">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Turquoise ocean waves at a tropical beach">
+          <div class="card-overlay"><span class="tag">BEACH</span><h3>Mirissa</h3><p>Slow days by the ocean</p><a href="#packages" class="text-link">Explore place ↗</a></div>
+        </article>
+        <article class="destination-card" data-category="culture" data-name="Kandy">
+          <img src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=900&q=85" alt="Temple and lake in Kandy">
+          <div class="card-overlay"><span class="tag">CULTURE</span><h3>Kandy</h3><p>Traditions, temples & timeless charm</p><a href="#packages" class="text-link">Explore place ↗</a></div>
+        </article>
+        <article class="destination-card" data-category="beach" data-name="Galle">
+          <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=900&q=85" alt="Historic coastal town architecture">
+          <div class="card-overlay"><span class="tag">COAST</span><h3>Galle</h3><p>Colonial streets meet ocean views</p><a href="#packages" class="text-link">Explore place ↗</a></div>
+        </article>
+        <article class="destination-card" data-category="nature" data-name="Nuwara Eliya">
+          <img src="https://images.unsplash.com/photo-1562602833-0f4ab2fc46e3?auto=format&fit=crop&w=900&q=85" alt="Green tea plantations in the highlands">
+          <div class="card-overlay"><span class="tag">HIGHLANDS</span><h3>Nuwara Eliya</h3><p>Tea gardens & cool mountain air</p><a href="#packages" class="text-link">Explore place ↗</a></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No destinations match your search. Try another keyword.</p>
+    </section>
+
+    <section class="experience-section" id="experiences">
+      <div class="container experience-layout">
+        <div class="experience-image">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=85" alt="Beautiful mountain lake surrounded by nature">
+          <div class="image-stamp">A little island<br><strong>BIG wonders</strong></div>
+        </div>
+        <div class="experience-copy">
+          <p class="eyebrow">MORE THAN JUST A HOLIDAY</p>
+          <h2>Make memories<br>that <em>stay with you.</em></h2>
+          <p>Meet local communities, taste unforgettable flavours and take the scenic route. We help you experience the island beyond the guidebook.</p>
+          <div class="experience-points">
+            <div><span class="point-icon">⌁</span><div><strong>Local experiences</strong><small>Connect with the people and culture.</small></div></div>
+            <div><span class="point-icon">✧</span><div><strong>Thoughtful journeys</strong><small>Trips designed around what you love.</small></div></div>
+            <div><span class="point-icon">♡</span><div><strong>Travel with care</strong><small>Discover responsibly and leave a light footprint.</small></div></div>
+          </div>
+          <a class="text-link dark-link" href="#about">Our story ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="packages">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p><h2>Curated <em>journeys</em></h2></div>
+        <p class="section-intro">A few ways to experience the island. Choose your favourite and let the planning begin.</p>
+      </div>
+      <div class="package-grid">
+        <article class="package-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Mountain hiking adventure">
+          <div class="package-body"><div class="package-meta"><span>4 DAYS / 3 NIGHTS</span><span>ADVENTURE</span></div><h3>Highland Escape</h3><p>Ella · Nuwara Eliya · Scenic train ride</p><div class="package-bottom"><strong>From $249 <small>/ person</small></strong><button class="book-button" data-package="Highland Escape">Enquire ↗</button></div></div>
+        </article>
+        <article class="package-card">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=85" alt="Tropical beach holiday">
+          <div class="package-body"><div class="package-meta"><span>5 DAYS / 4 NIGHTS</span><span>RELAXATION</span></div><h3>Southern Coastline</h3><p>Galle · Unawatuna · Mirissa</p><div class="package-bottom"><strong>From $329 <small>/ person</small></strong><button class="book-button" data-package="Southern Coastline">Enquire ↗</button></div></div>
+        </article>
+        <article class="package-card">
+          <img src="https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=85" alt="Ancient cultural architecture">
+          <div class="package-body"><div class="package-meta"><span>6 DAYS / 5 NIGHTS</span><span>CULTURE</span></div><h3>Island Heritage Trail</h3><p>Kandy · Sigiriya · Dambulla</p><div class="package-bottom"><strong>From $399 <small>/ person</small></strong><button class="book-button" data-package="Island Heritage Trail">Enquire ↗</button></div></div>
+        </article>
+      </div>
+      <p class="disclaimer">Package prices are sample estimates for this demo website, not live offers.</p>
+    </section>
+
+    <section class="hotel-section">
+      <div class="container hotel-layout">
+        <div><p class="eyebrow light">REST EASY, WAKE UP SOMEWHERE BEAUTIFUL</p><h2>Stay somewhere<br><em>special.</em></h2><p>From boutique stays in the hills to laid-back beach hideaways, find a place that makes the journey even better.</p><a href="#contact" class="button button-light">Ask about stays ↗</a></div>
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1100&q=85" alt="Beautiful tropical resort swimming pool">
+      </div>
+    </section>
+
+    <section class="section container gallery-section">
+      <div class="section-heading"><div><p class="eyebrow">POSTCARD MOMENTS</p><h2>A glimpse of <em>island life</em></h2></div><p class="section-intro">A collection of scenes that make Sri Lanka unforgettable.</p></div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=700&q=85" alt="Travel landscape">
+        <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=700&q=85" alt="Tropical palm trees">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=700&q=85" alt="Colourful coastal town">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=85" alt="Mountain landscape">
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-inner"><p class="eyebrow">THE STORY BEHIND THE JOURNEY</p><h2>Small island.<br><em>Endless stories.</em></h2><p>ExploreLanka is a travel concept built around meaningful discoveries. Our goal is to make exploring Sri Lanka feel personal, inspiring and easy — one memorable journey at a time.</p><a href="#contact" class="text-link dark-link">Let's plan something beautiful ↗</a></div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading"><div><p class="eyebrow">LET'S MAKE IT HAPPEN</p><h2>Start planning your <em>escape.</em></h2></div><p class="section-intro">Tell us a little about your dream trip. This demo form will show a confirmation on this page.</p></div>
+      <form class="contact-form" id="contactForm">
+        <label>Your name<input required name="name" placeholder="Enter your name"></label>
+        <label>Email address<input required type="email" name="email" placeholder="you@example.com"></label>
+        <label>Where would you like to go?<select name="destination"><option>I'm open to ideas</option><option>Ella</option><option>Sigiriya</option><option>Mirissa</option><option>Kandy</option><option>Galle</option></select></label>
+        <label>Tell us about your trip<textarea name="message" rows="4" placeholder="Travel dates, number of people, interests..."></textarea></label>
+        <button class="button button-dark" type="submit">Send enquiry <span>↗</span></button>
+        <p class="form-message" id="contactMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top"><a class="logo footer-logo" href="#top"><span class="logo-mark">✦</span> explore<span>lanka</span></a><p>Discover more. Travel deeper. Love the island.</p><a href="#top" class="back-top">Back to top ↑</a></div>
+    <div class="container footer-bottom"><span>© 2026 ExploreLanka. Portfolio demo project.</span><span>Made with curiosity in Sri Lanka ♡</span></div>
+  </footer>
+
+  <dialog class="booking-dialog" id="bookingDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+    <p class="eyebrow">YOUR JOURNEY STARTS HERE</p><h2>Enquire about <em id="selectedPackage">your trip</em></h2>
+    <form id="bookingForm">
+      <label>Your name<input required name="name" placeholder="Full name"></label>
+      <label>Email<input required type="email" name="email" placeholder="Email address"></label>
+      <label>Preferred travel date<input required type="date" name="date"></label>
+      <label>Number of travellers<input required type="number" name="travellers" min="1" max="20" value="2"></label>
+      <button class="button button-dark" type="submit">Submit enquiry ↗</button>
+      <p class="form-message" id="bookingMessage" role="status"></p>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
